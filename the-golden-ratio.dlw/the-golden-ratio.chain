@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1918
+slug  : the-golden-ratio
+seal  : bed33f9446c8a14fde172a4f2d0fa19448f9750386cd3f80d7b5983b8e40c763
+prev  : 7356f9d99b4e933e5d1cde8ea7435119ea89b1d627779d173aec3f66451dfd53
+link  : 5e281b3480674471952d8b7127470358c5373efc715632b3b5edc49c96b17f9a
+head  : 16651075227050e62a3d2d0290817d158cbd7dbf5e68d21f1c391f592ce6f58a
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
